@@ -1,0 +1,177 @@
+[
+  {
+    "f": "AdminBatchView.js",
+    "line": 341,
+    "txt": "Unblock"
+  },
+  {
+    "f": "AdminBatchView.js",
+    "line": 381,
+    "txt": "Block User"
+  },
+  {
+    "f": "AdminBatchView.js",
+    "line": 385,
+    "txt": "Dismiss"
+  },
+  {
+    "f": "AdminPage.js",
+    "line": 1121,
+    "txt": "View All"
+  },
+  {
+    "f": "AdminPage.js",
+    "line": 1177,
+    "txt": "Add Member"
+  },
+  {
+    "f": "AdminPage.js",
+    "line": 1250,
+    "txt": "Save"
+  },
+  {
+    "f": "AdminPage.js",
+    "line": 1251,
+    "txt": "Cancel"
+  },
+  {
+    "f": "AdminPage.js",
+    "line": 1255,
+    "txt": "Edit"
+  },
+  {
+    "f": "AdminPage.js",
+    "line": 1256,
+    "txt": "Remove"
+  },
+  {
+    "f": "AdminPage.js",
+    "line": 1445,
+    "txt": "Profile"
+  },
+  {
+    "f": "AdminPage.js",
+    "line": 1607,
+    "txt": "Discard"
+  },
+  {
+    "f": "AdminPage.js",
+    "line": 1608,
+    "txt": "Apply Changes"
+  },
+  {
+    "f": "AdminPage.js",
+    "line": 2079,
+    "txt": "Cancel"
+  },
+  {
+    "f": "AdminPage.js",
+    "line": 2080,
+    "txt": "Update Article"
+  },
+  {
+    "f": "AdminPage.js",
+    "line": 2567,
+    "txt": "Save"
+  },
+  {
+    "f": "AdminPage.js",
+    "line": 2568,
+    "txt": "Cancel"
+  },
+  {
+    "f": "AdminPage.js",
+    "line": 2607,
+    "txt": "Approve"
+  },
+  {
+    "f": "AdminPage.js",
+    "line": 2608,
+    "txt": "Reject"
+  },
+  {
+    "f": "AdminPage.js",
+    "line": 2612,
+    "txt": "Delete"
+  },
+  {
+    "f": "AdminPage.js",
+    "line": 2959,
+    "txt": "Create Chapter"
+  },
+  {
+    "f": "AdminPage.js",
+    "line": 2998,
+    "txt": "Save"
+  },
+  {
+    "f": "AdminPage.js",
+    "line": 2999,
+    "txt": "Cancel"
+  },
+  {
+    "f": "AdminPage.js",
+    "line": 3007,
+    "txt": "Edit"
+  },
+  {
+    "f": "AdminPage.js",
+    "line": 3008,
+    "txt": "Delete"
+  },
+  {
+    "f": "AdminPage.js",
+    "line": 3059,
+    "txt": "Close"
+  },
+  {
+    "f": "Contributepage.js",
+    "line": 129,
+    "txt": "Submit Contribution"
+  },
+  {
+    "f": "Contributepage.js",
+    "line": 145,
+    "txt": "Cancel Transaction"
+  },
+  {
+    "f": "Dashboard.js",
+    "line": 430,
+    "txt": "View All"
+  },
+  {
+    "f": "Dashboard.js",
+    "line": 887,
+    "txt": "Post your first job"
+  },
+  {
+    "f": "Dashboard.js",
+    "line": 1113,
+    "txt": "Cancel"
+  },
+  {
+    "f": "Jobs.js",
+    "line": 127,
+    "txt": "Clear all filters"
+  },
+  {
+    "f": "Navbar.js",
+    "line": 106,
+    "txt": "Logout"
+  },
+  {
+    "f": "Navbar.js",
+    "line": 126,
+    "txt": "Logout Admin"
+  },
+  {
+    "f": "Navbar.js",
+    "line": 158,
+    "txt": "Logout"
+  },
+  {
+    "f": "Navbar.js",
+    "line": 178,
+    "txt": "Logout"
+  }
+]
